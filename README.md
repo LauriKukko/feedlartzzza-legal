@@ -1,0 +1,2 @@
+# feedlartzzza-legal
+terms
